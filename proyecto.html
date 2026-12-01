@@ -40,11 +40,11 @@
             <div class="row g-3">
                 <article class="col-md-6"><div class="tarjeta-selva p-3 h-100">
                     <h3>Lucas Fabbro</h3>
-                    <p><strong>Aventura gráfica interactiva.</strong> <!-- EDITAR: sumá tu rol real (guion, arte, programación...) --></p>
+                    <p><strong>Aventura gráfica interactiva.</strong> Adaptación del guion ramificado en 19 pantallas, estructura de datos de textos y decisiones en p5.js, e integración del sitio web en Bootstrap 5 y GitHub Pages.</p>
                 </div></article>
                 <article class="col-md-6"><div class="tarjeta-selva p-3 h-100">
                     <h3>Tobias Bellido</h3>
-                    <p><strong>Videojuego.</strong> <!-- EDITAR: sumá el rol real de tu compañero --></p>
+                    <p><strong>Videojuego.</strong> Diseño y programación orientada a objetos del minijuego <em>Lluvia de troncos</em> en p5.js, mecánicas de colisión, temporizador e integración de efectos de sonido con p5.sound.</p>
                 </div></article>
             </div>
         </section>
@@ -52,34 +52,33 @@
         <section class="py-3">
             <h2>Proceso de producción</h2>
             <!-- Acordeón de Bootstrap: cada etapa se despliega al hacer click -->
-            <!-- EDITAR: reemplazá los textos por lo que realmente hicieron -->
             <div class="accordion" id="proceso">
                 <div class="accordion-item">
                     <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#e1" aria-expanded="true" aria-controls="e1">1. Elección del cuento y guion</button></h3>
-                    <div id="e1" class="accordion-collapse collapse show" data-bs-parent="#proceso"><div class="accordion-body">Elegimos el cuento de Quiroga y definimos qué escenas y decisiones tendría cada versión.</div></div>
+                    <div id="e1" class="accordion-collapse collapse show" data-bs-parent="#proceso"><div class="accordion-body">Elegimos el cuento <em>La guerra de los yacarés</em>, de Horacio Quiroga, y dividimos la adaptación en dos formatos: una aventura gráfica con 4 decisiones clave y 3 finales posibles, y un minijuego arcade donde hay que juntar 30 troncos en 25 segundos para construir el dique mientras se esquivan balas de cañón.</div></div>
                 </div>
                 <div class="accordion-item">
-                    <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e2" aria-expanded="false" aria-controls="e2">2. Dirección de arte</button></h3>
-                    <div id="e2" class="accordion-collapse collapse" data-bs-parent="#proceso"><div class="accordion-body">Definimos un estilo de ilustración a lápiz de color, con paleta de verdes, azules y cálidos de atardecer.</div></div>
+                    <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e2" aria-expanded="false" aria-controls="e2">2. Dirección de arte y sonido</button></h3>
+                    <div id="e2" class="accordion-collapse collapse" data-bs-parent="#proceso"><div class="accordion-body">Definimos una estética de ilustración a lápiz de color con paleta de verdes selváticos, azules de río y tonos cálidos de madera y atardecer. Acompañamos las escenas y mecánicas con música ambiental y efectos sonoros para los clics, los troncos, los disparos y los finales.</div></div>
                 </div>
                 <div class="accordion-item">
                     <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e3" aria-expanded="false" aria-controls="e3">3. Programación con p5.js</button></h3>
-                    <div id="e3" class="accordion-collapse collapse" data-bs-parent="#proceso"><div class="accordion-body">Programamos la aventura gráfica y el videojuego en p5.js, cada uno por separado.</div></div>
+                    <div id="e3" class="accordion-collapse collapse" data-bs-parent="#proceso"><div class="accordion-body">En la aventura gráfica organizamos las 19 pantallas y textos desde un archivo externo mediante arreglos y funciones modulares de navegación. En el videojuego aplicamos Programación Orientada a Objetos con las clases <code>Juego</code>, <code>Yacare</code>, <code>Tronco</code> y <code>Obstaculo</code> para controlar el movimiento por teclado, las colisiones y los estados de partida.</div></div>
                 </div>
                 <div class="accordion-item">
                     <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e4" aria-expanded="false" aria-controls="e4">4. Pruebas y publicación</button></h3>
-                    <div id="e4" class="accordion-collapse collapse" data-bs-parent="#proceso"><div class="accordion-body">Probamos ambos juegos, corregimos errores y publicamos todo en GitHub Pages.</div></div>
+                    <div id="e4" class="accordion-collapse collapse" data-bs-parent="#proceso"><div class="accordion-body">Integramos ambas entregas dentro de un sitio web responsivo hecho con Bootstrap 5 (con navegación adaptativa, tarjetas, pestañas y contenedores embebidos), verificamos las rutas multimedia y publicamos el proyecto completo en GitHub Pages.</div></div>
                 </div>
             </div>
         </section>
 
         <section class="py-3">
             <h2>Tecnologías</h2>
-            <p><span class="badge text-bg-success">p5.js</span> <span class="badge text-bg-success">Bootstrap 5</span> <span class="badge text-bg-success">GitHub Pages</span></p>
+            <p><span class="badge text-bg-success">p5.js</span> <span class="badge text-bg-success">p5.sound</span> <span class="badge text-bg-success">Bootstrap 5</span> <span class="badge text-bg-success">GitHub Pages</span></p>
         </section>
     </main>
     <footer class="py-3 text-center">
-        <p class="mb-0">Lucas Fabbro · Tobias Bellido · Cátedra · 2026</p>
+        <p class="mb-0">Lucas Fabbro · Tobias Bellido · Programación para medios interactivos orientada a las tecnologías web · 2026</p>
     </footer>
     <!-- JavaScript de Bootstrap (menú, pestañas y acordeón) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
