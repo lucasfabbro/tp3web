@@ -11,7 +11,7 @@ let fuente;
 let sonidoFondo, click;
 
 function preload() {
-  imagenes[0] = loadImage("data/Inicio.jpg");
+  imagenes[0] = loadImage("data/inicio.jpg");
   sonidoFondo = loadSound('data/fondo.mp3');
   click = loadSound('data/boton.mp3');
 
