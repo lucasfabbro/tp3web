@@ -1,0 +1,73 @@
+/* ===== Paleta tomada de la portada del juego =====
+   Verde selva: #1f4d2b | Madera: #e3b778 / #8a5a2b
+   Papel: #fbf3e0 | Cielo: #cfe5f2 | Texto: #2b2118 */
+
+body {
+    font-family: "Nunito", Arial, sans-serif;
+    color: #2b2118;
+    background: linear-gradient(#cfe5f2 0, #fbf3e0 360px) no-repeat, #fbf3e0;
+}
+
+/* Títulos con tipografía de pincel, como el cartel del juego */
+h1, h2, h3, .navbar-brand {
+    font-family: "Caveat Brush", Georgia, serif;
+    color: #1f5a2e;
+}
+
+/* ===== Navbar ===== */
+.navbar { background-color: #1f4d2b; }
+.navbar-brand { color: #f2c27a; font-size: 1.6rem; }
+.navbar .nav-link { color: #fbf3e0; transition: color 0.2s; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #f2c27a; }
+
+/* ===== Botón estilo cartel de madera ===== */
+.btn-madera {
+    font-family: "Caveat Brush", Georgia, serif;
+    font-size: 1.4rem;
+    padding: 0.4rem 1.6rem;
+    color: #3b2a14;
+    background-color: #e3b778;
+    border: 3px solid #8a5a2b;
+    border-radius: 16px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+.btn-madera:hover {
+    color: #3b2a14;
+    background-color: #f2c27a;
+    transform: translateY(-3px);
+}
+
+/* ===== Tarjetas ===== */
+.tarjeta-selva {
+    background-color: #fffaf0;
+    border: 2px solid #c9a46b;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(80, 55, 20, 0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.tarjeta-selva:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(80, 55, 20, 0.25);
+}
+
+/* ===== Imágenes ===== */
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #8a5a2b;
+    border-radius: 14px;
+}
+figcaption { font-style: italic; margin-top: 0.4rem; }
+
+/* ===== Pestañas y acordeón ===== */
+.nav-pills .nav-link { color: #1f4d2b; font-weight: 700; }
+.nav-pills .nav-link.active { background-color: #1f4d2b; color: #fbf3e0; }
+.accordion-button:not(.collapsed) { background-color: #e3b778; color: #3b2a14; }
+
+footer { background-color: #1f4d2b; color: #fbf3e0; }
+
+/* ===== Responsive ===== */
+@media (max-width: 576px) {
+    h1 { font-size: 2.2rem; }
+    .btn-madera { display: block; width: 100%; margin-bottom: 0.6rem; }
+}
